@@ -114,14 +114,6 @@ A data-driven analytical assistant designed to transform business data into mean
   />
 </p>
 
-### 🕹️ Pac-Man Mode
-
-<p align="center">
-  <img 
-    src="https://github.com/your-github-username/your-github-username/blob/output/pacman-contribution-graph.svg" 
-    alt="Pac-Man Contribution Graph"
-  />
-</p>
 
 > 👾 Collect contributions. Build projects. Level up your Data Science journey.
 
